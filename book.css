@@ -1,0 +1,28 @@
+.vdBook{color:#19283d;overflow-wrap:anywhere;padding-bottom:24px}
+.vdBook h2{font-size:22px;line-height:1.25;font-weight:800;letter-spacing:-.05em;margin:0 0 0 2px}
+.vdBook .bar,.vdBook .tools,.vdBook .row{display:flex;align-items:center;gap:6px}
+.vdBook .bar{justify-content:space-between;margin-bottom:14px}
+.vdBook .bar h2{flex:1}
+.vdBook .tools{flex-wrap:wrap;margin:10px 0}
+.vdBook button{font-size:14px;font-weight:600;border:0;border-radius:13px;background:#eaf0f7;color:#41546b;min-height:40px;padding:8px 12px;cursor:pointer;touch-action:manipulation}
+.vdBook button:active{transform:scale(.97)}
+.vdBook button.blue,.vdBook button[aria-pressed=true]{background:#2275ed;color:white}
+.vdBook button.danger{color:#c03245;background:#ffedef}
+.vdBook button.wide{width:100%;min-height:50px;font-size:16px}
+.vdBook label{display:block;font-size:14px;color:#41546b;font-weight:600;margin:14px 0}
+.vdBook :is(input,textarea,select){display:block;width:100%;padding:14px;border-radius:14px;background:white;border:1px solid #dce4ee;font:inherit;font-size:16px;color:#1b2c42;font-weight:400;margin-top:7px}
+.vdBook p,.vdBook small{font-size:14px;color:#65758b;margin:12px 0}
+.vdBook button.day{width:100%;margin-top:12px;background:white;padding:19px;border-radius:20px;display:grid;grid-template-columns:1fr auto;gap:12px;text-align:left;border:1px solid #eaf0f7;color:#226bcc}
+.vdBook strong{font-size:17px;color:#19283d}
+.vdBook progress{grid-column:1/-1;width:100%;height:6px;border-radius:8px;overflow:hidden;accent-color:#277bff}
+.vdBook progress::-webkit-progress-bar{background:#eff4fa}
+.vdBook progress::-webkit-progress-value{background:#277bff;border-radius:8px}
+.vdBook article{background:white;margin:6px 0;border-radius:16px;padding:6px;box-shadow:0 1px 4px #17395908}
+.vdBook .row button{background:transparent;min-width:36px;padding:6px 3px;font-size:20px;color:#71849a}
+.vdBook .row button[aria-pressed=true]{color:#2173e5;background:#eaf3ff}
+.vdBook .row button.star{color:#dd9200;font-size:24px}
+.vdBook .row button.pair{display:grid;grid-template-columns:1fr 1fr;align-items:center;flex:1;gap:10px;text-align:left;font-size:15px;font-weight:500;color:#42546b}
+.vdBook article section{padding:10px 12px;font-size:16px;line-height:1.65;border-top:1px solid #eff3f8}
+.vdBook article section .bar{margin-bottom:0;font-size:14px}
+.vdBook a,.vdBook button.complete{color:#146ce4;text-decoration:none}
+.vdBook button.complete{margin:3px 6px;background:#edf5ff}

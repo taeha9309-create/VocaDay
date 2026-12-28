@@ -1,0 +1,40 @@
+.ds{display:grid;gap:14px;color:#18263b;letter-spacing:-.025em;grid-template-columns:minmax(0,1fr)}
+.ds header,.ds-month,.ds-row span,.ds-rank{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.ds h1,.ds h2,.ds p{margin:0}
+.ds h1{font-size:26px;font-weight:850;letter-spacing:-1px}
+.ds h2{font-size:18px;font-weight:750}
+.ds header span,.ds small,.ds p{color:#63748a;font-size:14px}
+.ds p{margin-top:10px}
+.ds section,.ds-count button{padding:18px;background:white;border-radius:22px;border:1px solid #eaf0f7;box-shadow:0 3px 12px #243f6707}
+.ds section.ds-hero{background:linear-gradient(120deg,#185fe8,#398aff);color:white;padding:20px 22px;position:relative;overflow:hidden;font-size:15px;font-weight:600;border:none}
+.ds-hero svg{position:absolute;width:37%;height:90%;right:3%;top:5%}
+.ds-hero strong{font-size:39px;line-height:1.35;letter-spacing:-.06em}
+.ds-hero p{color:#eff6ff;font-weight:500;margin:4px 0 0;font-size:13px}
+.ds button{cursor:pointer}
+.ds button:active{opacity:.72}
+.ds-row{display:block;margin:14px 0 0;width:100%;text-align:left}
+.ds-row strong,.ds-rank strong{overflow-wrap:anywhere}
+.ds-row small,.ds-rank small{white-space:nowrap}
+.ds progress{display:block;width:100%;height:7px;margin-top:9px;border:0;border-radius:8px;overflow:hidden;appearance:none;background:#edf2fa}
+.ds progress::-webkit-progress-bar{background:#edf2fa}
+.ds progress::-webkit-progress-value{background:#2977fa;border-radius:8px}
+.ds-pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ds section .ds-pair{margin-top:17px}
+.ds section .ds-pair button{background:#216af0;color:#fff;padding:13px 0;font-weight:700;border-radius:13px}
+.ds section .ds-pair button:first-child{background:#eaf2ff;color:#145bce}
+.ds-count button{text-align:left;padding:15px 18px}
+.ds-count span{color:#53627a;font-size:14px;font-weight:600}
+.ds-count b{display:block;font-size:22px;margin-top:3px}
+.ds-month{gap:0}
+.ds-month h2{margin-right:auto}
+.ds-month button{width:34px;height:42px;font-size:24px;color:#216af0}
+.ds-month button:disabled{color:#c1cada}
+.ds-month b{font-size:14px}
+.ds-grid{display:grid;grid-template-columns:repeat(7,1fr);justify-items:center;align-items:center;gap:5px 0;font-size:14px}
+.ds-grid small{font-size:12px;margin:5px 0}
+.ds-grid span{width:31px;line-height:31px;text-align:center;border-radius:50%}
+.ds-grid [aria-current=date]{outline:1px solid #2977fa;outline-offset:1px}
+.ds-done{background:#216af0;color:white}
+.ds-rank{padding:13px 0;border-bottom:1px solid #eff2f7}
+.ds-rank b{color:#216af0;width:24px}
+.ds-rank strong{margin-right:auto}

@@ -1,0 +1,29 @@
+.vd-quiz{display:grid;gap:14px;overflow-wrap:anywhere;color:#192a42}
+.vd-quiz section,.vd-quiz .q-card{background:white;border-radius:22px;padding:20px;box-shadow:0 3px 14px #204d8010}
+.vd-quiz h2{font-size:23px;line-height:1.35;font-weight:750;margin:0}
+.vd-quiz h3{font-size:15px;font-weight:700;margin:18px 0 10px}
+.vd-quiz h3:first-child{margin-top:0}
+.vd-quiz button{font:inherit;font-size:15px;font-weight:600;line-height:1.35;border-radius:14px;min-height:46px;padding:11px 10px;background:#eaf0f8;color:#394961;border:1px solid transparent;transition:background .15s}
+.vd-quiz button:active{filter:brightness(.95)}
+.vd-quiz button[aria-pressed=true]{background:#e5f0ff;border-color:#75afff;color:#0758cf}
+.vd-quiz .q-main{background:#196bf0;color:white;font-size:17px;padding:16px}
+.vd-quiz .q-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.vd-quiz .q-options:has(button:nth-child(3):last-child){grid-template-columns:repeat(3,minmax(0,1fr))}
+.vd-quiz .q-days{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.vd-quiz .q-days button{background:#f6f8fc}
+.vd-quiz .q-row{display:flex;gap:10px;justify-content:space-between;align-items:center}
+.vd-quiz .q-row button{min-width:48px}
+.vd-quiz progress{width:100%;height:7px;accent-color:#2476f6;border-radius:10px;overflow:hidden}
+.vd-quiz progress::-webkit-progress-value{background:#2476f6}
+.vd-quiz progress::-webkit-progress-bar{background:#e2ebfc}
+.vd-quiz small{display:block;font-size:14px;color:#61718a;margin-top:10px}
+.vd-quiz .q-choice{text-align:left;background:white;font-size:17px;padding:17px;opacity:1}
+.vd-quiz .q-right{background:#dbf9ed;color:#096c47}
+.vd-quiz .q-error,.vd-quiz [role=alert]{color:#b82836;background:#ffe8e9;border-radius:14px;padding:14px}
+.vd-quiz .q-card{min-height:40vh;touch-action:none;user-select:none;-webkit-user-select:none}
+.vd-quiz .q-card b{font-size:29px;color:#192a42}
+.vd-quiz .q-detail{margin-top:14px;border-top:1px solid #e6eef7;padding-top:14px;text-align:left;font-weight:400}
+.vd-quiz p{margin:10px 0 0}
+.vd-quiz .q-ring,.vd-quiz .q-ring b{display:grid;place-items:center;border-radius:50%}
+.vd-quiz .q-ring{width:130px;height:130px;margin:18px auto}
+.vd-quiz .q-ring b{background:white;color:#1766e8;width:108px;height:108px;font-size:28px}

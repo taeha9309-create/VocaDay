@@ -1,0 +1,21 @@
+{
+  "name": "vocaday",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node node_modules/vite/bin/vite.js",
+    "build": "tsc && vite build",
+    "test": "playwright test -c tests/playwright.config.ts"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "@playwright/test": "1.65.1",
+    "@types/react": "18.3.32",
+    "@types/react-dom": "18.3.7",
+    "vite": "8.3.8",
+    "typescript": "5.9.3",
+    "tailwindcss": "4.3.5",
+    "@tailwindcss/vite": "4.3.5"
+  }
+}

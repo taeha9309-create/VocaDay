@@ -1,0 +1,1 @@
+Read SPEC.md before work. Map each task to acceptance IDs and name the files owned. Main agent owns model.ts, storage, integration and deployment. Check type safety, production build, Playwright regression suite and manual iOS checklist separately. Do not change scope or weaken assertions to pass tests. Report unverified results.
